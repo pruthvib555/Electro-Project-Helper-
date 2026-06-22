@@ -1,0 +1,9 @@
+{
+  "name": "Remix: ELECTRO PROJECT HELPER",
+  "description": "Your intelligent assistant for finding the right electronic components and real-time market prices for any project.",
+  "requestFramePermissions": [
+    "geolocation",
+    "camera"
+  ],
+  "majorCapabilities": []
+}
